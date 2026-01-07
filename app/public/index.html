@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="manifest" href="/manifest.json">
+
+
+    <title>Skincare</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="head-h1"></h1>
+    </header>
+
+
+    <section class="routine">
+
+    </section>
+
+
+    <footer>
+        <p></p>
+    </footer>
+</body>
+<script type="module" src="./firebase.js"></script>
+<script type="module" src="./routine.js"></script>
+<script type="module">
+    window.addEventListener("load", () => {
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("/sw.js");
+        }
+    });
+
+    import { showData } from "./showData.js";
+    showData();
+</script>
+
+</html>
